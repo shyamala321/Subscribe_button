@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background: peachpuff;
+    background-repeat: no-repeat;
+    color:white;
+    height:66vh;
+}
+p{
+    font-size: 30px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-top: 220px;
+    color:red;
+}
+button{
+    padding: 15px 20px;
+    margin-left: 550px;
+    margin-top: 20px;
+    outline: none;
+}
+.js-btn{
+    text-align: center;
+    padding-left:30px;
+    border: 2px solid blueviolet ;
+    border-radius: 20px;
+    font-size: 20px;
+    color:black;
+    background: rgb(245, 206, 206);
+    font-weight: 600;
+    box-shadow: 0 0 5px black;
+    margin-left: 580px;
+}
+.js-btn:hover{
+    box-shadow: 0 2px 13px blueviolet,0 0 10px white;
+    background: linear-gradient(blueviolet,deeppink);
+    color:white;
+    transition:.3s ease;
+}

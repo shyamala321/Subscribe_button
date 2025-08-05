@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom project 1</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-----You Tube Subscribe Button-->
+    <p>Youtube Subscribe Button</p>
+    <button 
+    onclick="subscribe()"
+    
+    class="js-btn">Subscribe</button>
+    <script>
+        function subscribe(){
+           const buttonelement = document.querySelector('.js-btn');
+        if(buttonelement.innerText==='Subscribe'){
+          buttonelement.innerHTML='Subscribed'
+        }
+        else{
+          buttonelement.innerHTML='Subscribe'
+        }
+    }
+    </script>
+</body>
+</html>
